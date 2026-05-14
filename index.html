@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blast RP | Police Rules</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+body{
+background: linear-gradient(135deg,#0f172a,#020617);
+color:white;
+overflow-x:hidden;
+}
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background: url('https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=1500&q=80');
+background-size:cover;
+background-position:center;
+position:relative;
+}
+header::after{
+content:"";
+position:absolute;
+top:0;left:0;
+width:100%;height:100%;
+background:rgba(0,0,0,0.7);
+}
+header h1{
+font-size:60px;
+z-index:1;
+letter-spacing:3px;
+}
+header p{
+font-size:20px;
+z-index:1;
+margin-top:10px;
+opacity:0.8;
+}
+.btn{
+margin-top:20px;
+padding:12px 25px;
+background:#ef4444;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+z-index:1;
+transition:0.3s;
+}
+.btn:hover{
+background:#dc2626;
+transform:scale(1.05);
+}
+section{
+padding:60px 20px;
+text-align:center;
+}
+section h2{
+font-size:40px;
+margin-bottom:30px;
+}
+.rules{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+max-width:1000px;
+margin:auto;
+}
+.card{
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:12px;
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.1);
+transition:0.3s;
+}
+.card:hover{
+transform:translateY(-10px);
+background:rgba(255,255,255,0.1);
+}
+footer{
+background:#020617;
+text-align:center;
+padding:30px;
+border-top:1px solid rgba(255,255,255,0.1);
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>BLAST RP POLICE</h1>
+<p>Official Rules & Regulations for LSPD Roleplay</p>
+<button class="btn" onclick="document.getElementById('rules').scrollIntoView({behavior:'smooth'})">View Rules</button>
+</header>
+
+<section id="rules">
+<h2>Police RP Rules</h2>
+<div class="rules">
+<div class="card">
+<h3>No Random Arrest</h3>
+<p>You must have valid RP reason before arresting any player.</p>
+</div>
+<div class="card">
+<h3>Respect RP Logic</h3>
+<p>Always follow realistic police behavior and chain of command.</p>
+</div>
+<div class="card">
+<h3>No PowerGaming</h3>
+<p>Do not force unrealistic actions on other players.</p>
+</div>
+<div class="card">
+<h3>Use Bodycam RP</h3>
+<p>All interactions must be recorded and roleplayed properly.</p>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Blast RP - All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
